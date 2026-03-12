@@ -1,6 +1,6 @@
 require "./scene/start"
 
-module TemplateGameSDL
+module XplGame
   class SceneManager < GSDL::SceneManager
     getter start
 

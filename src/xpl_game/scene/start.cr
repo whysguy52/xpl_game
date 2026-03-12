@@ -1,4 +1,4 @@
-module TemplateGameSDL
+module XplGame
   class Scene::Start < GSDL::Scene
     @sprite : GSDL::AnimatedSprite
     @text : GSDL::Text
@@ -22,7 +22,7 @@ module TemplateGameSDL
       @sprite.play("fire")
 
       color = GSDL::Color.new(g: 255, a: 255)
-      @text = GSDL::Text.new(text: "TemplateGameSDL!", color: color)
+      @text = GSDL::Text.new(text: "XplGame!", color: color)
       @text.center(width: Game.width, height: Game.height - 300)
 
       # tween sprite to start

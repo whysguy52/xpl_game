@@ -1,12 +1,12 @@
-name: template_game_sdl
+name: xpl_game
 version: 0.1.0
 
 authors:
   - Matt Swieboda <mswieboda@users.noreply.github.com>
 
 targets:
-  template_game_sdl:
-    main: src/template_game_sdl.cr
+  xpl_game:
+    main: src/xpl_game.cr
 
 dependencies:
   game_sdl:

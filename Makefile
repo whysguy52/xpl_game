@@ -1,6 +1,6 @@
 CRYSTAL_COMPILER := crystal
 SOURCE_DIR := src
-SOURCE_FILE := template_game_sdl
+SOURCE_FILE := xpl_game
 BUILD_DIR := build
 LIB_DIR := lib
 SDL3_MIXER_LIB_DIR := /usr/local/lib

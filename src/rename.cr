@@ -1,6 +1,6 @@
 class Rename
-  ClassName = "TemplateGameSDL"
-  FileName = "template_game_sdl"
+  ClassName = "XplGame"
+  FileName = "xpl_game"
   ReplaceFiles = [
     "Makefile",
     "README.md",
@@ -55,7 +55,7 @@ class Rename
     puts
     puts "Okay, lets go custom, one by one"
     puts
-    print "Rename TemplateGameSDL class to: "
+    print "Rename XplGame class to: "
 
     @class_name = gets || ""
 

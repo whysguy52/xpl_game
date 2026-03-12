@@ -1,9 +1,9 @@
 require "./scene_manager"
 
-module TemplateGameSDL
+module XplGame
   class Game < GSDL::Game
     def initialize
-      super(title: "TemplateGameSDL", width: 800, height: 600)
+      super(title: "XplGame", width: 800, height: 600)
     end
 
     def init
